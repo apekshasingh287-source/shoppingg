@@ -15,7 +15,7 @@ product4 = input("Enter fourth product name: ")
 price4 = float(input("Enter fourth product price: "))
 
 # Additional product
-product5 = "Bluetooth Speaker"
+product5 = "Bluetooth Speaker" 
 price5 = float(input("Enter Bluetooth Speaker price: "))
 
 # Calculate total amount
