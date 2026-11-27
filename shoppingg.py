@@ -14,8 +14,12 @@ price3 = float(input("Enter third product price: "))
 product4 = input("Enter fourth product name: ")
 price4 = float(input("Enter fourth product price: "))
 
+# Additional product
+product5 = "Bluetooth Speaker"
+price5 = float(input("Enter Bluetooth Speaker price: "))
+
 # Calculate total amount
-total = price1 + price2 + price3 + price4
+total = price1 + price2 + price3 + price4 + price5
 
 # Display bill
 print("\n===== PURCHASE DETAILS =====")
@@ -23,6 +27,7 @@ print(product1, ":", price1)
 print(product2, ":", price2)
 print(product3, ":", price3)
 print(product4, ":", price4)
+print(product5, ":", price5)
 
 print("-----------------------------")
 print("Total Purchase Amount: Rs.", total)
